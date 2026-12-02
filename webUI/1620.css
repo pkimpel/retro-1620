@@ -22,14 +22,6 @@ H1 {
     font-size:          14pt;
     font-weight:        bold}
 
-.registerRoundedBorder {
-    border-top:         2px solid white;
-    border-left:        2px solid white;
-    border-right:       2px solid white;
-    border-bottom:      none;
-    height:             48px;
-    border-radius:      24px}
-
 #VersionDiv {
     position:           absolute;
     top:                4px;

@@ -21,6 +21,16 @@ import {Register} from "../emulator/Register.js";
 
 class PanelRegister {
 
+    static hSpacing = 28;               // horizontal lamp spacing, pixels
+    static hOffset = 14;                // horizontal lamp offset within container
+    static vSpacing = 40;               // vertical lamp spacing, pixels
+    static vOffset = 74;                // vertical lamp offset within container
+    static lampDiameter = 18;           // lamp outer diameter including border ring, pixels
+    static panelClass = "panelRegister";
+    static captionClass = "panelRegCaption";
+    static captionSpanClass = "panelRegSpan";
+    static boxCaptionClass = "boxCaption";
+
     constructor(parent, digits, hasFlag, bottomRow, idPrefix) {
         /* Parameters:
             parent      the DOM element (usually a <div>) within which the register will be built.
@@ -162,16 +172,3 @@ class PanelRegister {
     }
 
 } // class PanelRegister
-
-
-// Static class properties
-
-PanelRegister.hSpacing = 28;            // horizontal lamp spacing, pixels
-PanelRegister.hOffset = 14;             // horizontal lamp offset within container
-PanelRegister.vSpacing = 40;            // vertical lamp spacing, pixels
-PanelRegister.vOffset = 74;             // vertical lamp offset within container
-PanelRegister.lampDiameter = 18;        // lamp outer diameter including border ring, pixels
-PanelRegister.panelClass = "panelRegister";
-PanelRegister.captionClass = "panelRegCaption";
-PanelRegister.captionSpanClass = "panelRegSpan";
-PanelRegister.boxCaptionClass = "boxCaption";

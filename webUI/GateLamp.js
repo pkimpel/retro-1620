@@ -15,6 +15,20 @@ export {GateLamp};
 
 class GateLamp {
 
+    static topCaptionClass = "gateLampTopCaption";
+    static bottomCaptionClass = "gateLampBottomCaption";
+    static lampClass = "gateLamp";
+    static litClass = "gateLamp gateLit";
+    static lampLevels = 6;
+    static levelClass = [               // CSS class names for the lamp levels
+            GateLamp.lampClass,
+            GateLamp.litClass + "1",
+            GateLamp.litClass + "2",
+            GateLamp.litClass + "3",
+            GateLamp.litClass + "4",
+            GateLamp.litClass + "5",
+            GateLamp.litClass];
+
     constructor(parent, x, y, id) {
         /* Parameters:
             parent      the DOM container element for this lamp object.
@@ -90,20 +104,3 @@ class GateLamp {
     }
 
 } // class GateLamp
-
-
-// Static class properties
-
-GateLamp.topCaptionClass = "gateLampTopCaption";
-GateLamp.bottomCaptionClass = "gateLampBottomCaption";
-GateLamp.lampClass = "gateLamp";
-GateLamp.litClass = "gateLamp gateLit";
-GateLamp.lampLevels = 6;
-GateLamp.levelClass = [                 // CSS class names for the lamp levels
-            GateLamp.lampClass,
-            GateLamp.litClass + "1",
-            GateLamp.litClass + "2",
-            GateLamp.litClass + "3",
-            GateLamp.litClass + "4",
-            GateLamp.litClass + "5",
-            GateLamp.litClass];

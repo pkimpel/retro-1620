@@ -3602,7 +3602,8 @@ class Processor {
         /* Executes I-Cycle 5. Resets the P gate to process the Q address and
         clears registers. Sets the 4- and 2-bits in XR from Q8, Q9 flags as
         necessary. For immediate ops and 60 (BS), does nothing else.
-        For I/O, BI, BNI, BBT, BMK ops, only loads DR from Q8, Q9.
+        For I/O, BI, BNI ops, only loads DR from Q8, Q9.
+        For BBT, BMK ops, loads the MARS registers only from Q8, Q9 and leaves DR as-is.
         For all other ops:
            - Shifts DR-even (with the stashed Q7 digit) to DR-odd and sets Q7
              in the MARS registers from that digit.
@@ -3851,6 +3852,8 @@ class Processor {
             this.regPR2.value = this.regMAR.value;
             this.regPR2.decr(1);
         } else {                        // otherwise, set the appropriate address registers and finish
+            this.gateCOMP.value = 0;    // make sure COMP & carries are off at start of E cycles.
+            this.gateCARRY_IN.value = this.gateCARRY_OUT.value = 0;
             if (this.gateP.value) {
                 this.regOR2.value = this.regOR3.value = this.regMAR.value = this.regXBR.value;
             } else {

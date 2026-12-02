@@ -7,7 +7,7 @@
 ************************************************************************
 * IBM 1620 emulator common style sheet.
 ************************************************************************
-* 20212-07-19  P.Kimpel
+* 2022-07-19  P.Kimpel
 *   Original version, from retro-g15 Common.css
 ***********************************************************************/
 
@@ -418,7 +418,6 @@ BUTTON.greenLit {
 DIV.toggleSwitchBox {
     position:           absolute;
     width:              24px;
-    /*height:             30px;*/
     cursor:             pointer}
 DIV.toggleSwitchBox IMG {
     width:              100%}

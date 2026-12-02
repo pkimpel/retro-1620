@@ -15,6 +15,15 @@ export {MARSelectorKnob};
 
 class MARSelectorKnob {
 
+    static className = "selectorKnob";
+    static canvasColor = "transparent";
+    static cupClassName = "MARSelectorCup";
+    static captionClassName = "MARSelectorCaption";
+    static degrees = Math.PI/180;
+    static baseAngle = 36*MARSelectorKnob.degrees/2;
+    static tipAngle = 6*MARSelectorKnob.degrees/2;
+
+
     constructor(parent, id, initial, positions, captions) {
         /* Constructor for the 1620 Control Panel MARS Register Selector knob.
             parent      the containing DOM element; the control will be sized to fill
@@ -251,14 +260,3 @@ class MARSelectorKnob {
     }
 
 } // class MARSelectorKnob
-
-
-// Static class properties
-
-MARSelectorKnob.className = "selectorKnob";
-MARSelectorKnob.canvasColor = "transparent";
-MARSelectorKnob.cupClassName = "MARSelectorCup";
-MARSelectorKnob.captionClassName = "MARSelectorCaption";
-MARSelectorKnob.degrees = Math.PI/180;
-MARSelectorKnob.baseAngle = 36*MARSelectorKnob.degrees/2;
-MARSelectorKnob.tipAngle = 6*MARSelectorKnob.degrees/2;

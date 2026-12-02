@@ -15,6 +15,38 @@ export {BitField}
 
 class BitField {
 
+    static pow2 = [     // powers of 2 from 0 to 52
+                     0x1,              0x2,              0x4,              0x8,
+                    0x10,             0x20,             0x40,             0x80,
+                   0x100,            0x200,            0x400,            0x800,
+                  0x1000,           0x2000,           0x4000,           0x8000,
+                 0x10000,          0x20000,          0x40000,          0x80000,
+                0x100000,         0x200000,         0x400000,         0x800000,
+               0x1000000,        0x2000000,        0x4000000,        0x8000000,
+              0x10000000,       0x20000000,       0x40000000,       0x80000000,
+             0x100000000,      0x200000000,      0x400000000,      0x800000000,
+            0x1000000000,     0x2000000000,     0x4000000000,     0x8000000000,
+           0x10000000000,    0x20000000000,    0x40000000000,    0x80000000000,
+          0x100000000000,   0x200000000000,   0x400000000000,   0x800000000000,
+         0x1000000000000,  0x2000000000000,  0x4000000000000,  0x8000000000000,
+        0x10000000000000];
+
+    static mask2 = [    // (2**n)-1 for n from 0 to 52
+                     0x0,              0x1,              0x3,              0x7,
+                    0x0F,             0x1F,             0x3F,             0x7F,
+                   0x0FF,            0x1FF,            0x3FF,            0x7FF,
+                  0x0FFF,           0x1FFF,           0x3FFF,           0x7FFF,
+                 0x0FFFF,          0x1FFFF,          0x3FFFF,          0x7FFFF,
+                0x0FFFFF,         0x1FFFFF,         0x3FFFFF,         0x7FFFFF,
+               0x0FFFFFF,        0x1FFFFFF,        0x3FFFFFF,        0x7FFFFFF,
+              0x0FFFFFFF,       0x1FFFFFFF,       0x3FFFFFFF,       0x7FFFFFFF,
+             0x0FFFFFFFF,      0x1FFFFFFFF,      0x3FFFFFFFF,      0x7FFFFFFFF,
+            0x0FFFFFFFFF,     0x1FFFFFFFFF,     0x3FFFFFFFFF,     0x7FFFFFFFFF,
+           0x0FFFFFFFFFF,    0x1FFFFFFFFFF,    0x3FFFFFFFFFF,    0x7FFFFFFFFFF,
+          0x0FFFFFFFFFFF,   0x1FFFFFFFFFFF,   0x3FFFFFFFFFFF  , 0x7FFFFFFFFFFF,
+         0x0FFFFFFFFFFFF,  0x1FFFFFFFFFFFF,  0x3FFFFFFFFFFFF,  0x7FFFFFFFFFFFF,
+        0x0FFFFFFFFFFFFF];
+
     // No constructor
 
     /**************************************/
@@ -123,38 +155,3 @@ class BitField {
     }
 
 } // class BitField
-
-
-// Static class properties
-
-BitField.pow2 = [ // powers of 2 from 0 to 52
-                     0x1,              0x2,              0x4,              0x8,
-                    0x10,             0x20,             0x40,             0x80,
-                   0x100,            0x200,            0x400,            0x800,
-                  0x1000,           0x2000,           0x4000,           0x8000,
-                 0x10000,          0x20000,          0x40000,          0x80000,
-                0x100000,         0x200000,         0x400000,         0x800000,
-               0x1000000,        0x2000000,        0x4000000,        0x8000000,
-              0x10000000,       0x20000000,       0x40000000,       0x80000000,
-             0x100000000,      0x200000000,      0x400000000,      0x800000000,
-            0x1000000000,     0x2000000000,     0x4000000000,     0x8000000000,
-           0x10000000000,    0x20000000000,    0x40000000000,    0x80000000000,
-          0x100000000000,   0x200000000000,   0x400000000000,   0x800000000000,
-         0x1000000000000,  0x2000000000000,  0x4000000000000,  0x8000000000000,
-        0x10000000000000];
-
-BitField.mask2 = [ // (2**n)-1 for n from 0 to 52
-                     0x0,              0x1,              0x3,              0x7,
-                    0x0F,             0x1F,             0x3F,             0x7F,
-                   0x0FF,            0x1FF,            0x3FF,            0x7FF,
-                  0x0FFF,           0x1FFF,           0x3FFF,           0x7FFF,
-                 0x0FFFF,          0x1FFFF,          0x3FFFF,          0x7FFFF,
-                0x0FFFFF,         0x1FFFFF,         0x3FFFFF,         0x7FFFFF,
-               0x0FFFFFF,        0x1FFFFFF,        0x3FFFFFF,        0x7FFFFFF,
-              0x0FFFFFFF,       0x1FFFFFFF,       0x3FFFFFFF,       0x7FFFFFFF,
-             0x0FFFFFFFF,      0x1FFFFFFFF,      0x3FFFFFFFF,      0x7FFFFFFFF,
-            0x0FFFFFFFFF,     0x1FFFFFFFFF,     0x3FFFFFFFFF,     0x7FFFFFFFFF,
-           0x0FFFFFFFFFF,    0x1FFFFFFFFFF,    0x3FFFFFFFFFF,    0x7FFFFFFFFFF,
-          0x0FFFFFFFFFFF,   0x1FFFFFFFFFFF,   0x3FFFFFFFFFFF  , 0x7FFFFFFFFFFF,
-         0x0FFFFFFFFFFFF,  0x1FFFFFFFFFFFF,  0x3FFFFFFFFFFFF,  0x7FFFFFFFFFFFF,
-        0x0FFFFFFFFFFFFF];
